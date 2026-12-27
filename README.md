@@ -2,7 +2,7 @@
 Abner Bucol | Single-site workflow | 13.57224° N, 121.08587° E | 80 km
 
 ## Purpose and scope
-Re-run the final historical analysis from the earlier *Compare Marine Variables Philippines* workflow, but for Verde Island (Isla Verde, Verde Island Passage) only. No other site's results enter the analysis. The previous project remains read-only. The primary historical comparison is **1900–1919 vs 1999–2018**, with annual trajectories from 1900 through 2018 inclusive (119 years), the same windows as the previous workflow. The late period is a contemporary-era baseline, not a measurement in 2026.
+This study examines century-scale changes in sea surface temperature, land use, human population, and potential fishing pressure within an 80-km radius of Verde Island (Isla Verde), Philippines. It compares historical (1900–1919) and contemporary (1999–2018) conditions using annual reconstructed data spanning 1900–2018.
 
 The original source scripts and archived inputs are from the author's [public project](https://github.com/abnerbucol2021/temporal_environmental_data), commit ed43b77aabd78bbef275a6b95fce251abd33e4b4. Their original results at the three locations were reproduced to the displayed precision as a regression check before generating the single-site results. No cross-site ranking, cross-site standardization, radar comparison, or composite pressure index is included here.
 
