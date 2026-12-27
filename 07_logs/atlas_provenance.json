@@ -1,0 +1,8 @@
+{
+  "source": "https://allencoralatlas.org/geoserver/ows",
+  "layer": "coral-atlas:benthic_data_verbose",
+  "retrieved_utc": "2026-12-27T15:45:09.716019+00:00",
+  "local_sha256": null,
+  "merged_source_sha256": "959e96e25d62ed7a7a581674c6f9fbcf1a359580de2f7b8e651a663caca05d08",
+  "temporal_status": "modern_snapshot"
+}

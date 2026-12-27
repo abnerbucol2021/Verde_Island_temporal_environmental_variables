@@ -1,0 +1,6 @@
+ALL STAGES PASSED.
+Historical master: 119 annual Verde Island rows, 1900–2018, no missing values.
+Modern Atlas: 193.205 km² mapped habitat; Coral/Algae 100.159 km². Sand + Rubble 35.536 km².
+QC: removed 358 duplicates among 39588 clipped polygons. Corrected raw area 214.933 km² to 193.205 km²; cross-class residual 0.537 m².
+67 complete WFS leaf tiles (coverage CSV); no server-capped leaf accepted. PNGs and PDF file boundaries verified.
+Original historical contrast replicated to displayed precision. No other site included in the production master.

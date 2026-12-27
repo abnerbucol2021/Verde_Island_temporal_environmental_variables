@@ -1,0 +1,34 @@
+VERDE ISLAND, PHILIPPINES | TEMPORAL ENVIRONMENTAL VARIABLES
+
+Center: 13.57224 N, 121.08587 E; radius 80 km. The final analysis examines Verde Island only.
+
+Historical analysis (same as previous project):
+1900–1919 vs 1999–2018 (annual data 1900–2018).
+Regional SST: 28.049 to 28.768 °C (+0.719 °C). Nearest ERSST v5 grid cell 14 N, 122 E, center 109.58 km from study point. Supplementary coarse source-grid footprint weighted change within the 80 km circle: +0.730 °C, not an independently resolved local measurement.
+Human population reconstruction: 551,142 to 5,767,944 persons (+946.54%).
+Cropland fraction of entire buffer: 7.51% to 20.02% (+12.50 percentage points).
+Pasture: 1.98% to 4.08% (+2.10 pp).
+Forest/natural vegetation: 44.79% to 27.96% (−16.83 pp).
+Urban: 0.27% to 1.82% (+1.55 pp).
+
+Static ETOPO 2022: marine area within 80 km is 8,507.28 km²;
+area >0–10 m depth is 185.08 km², >10–20 m is 200.31 km²,
+and >20–30 m is 172.14 km². Total >0–30 m is 557.53 km²
+(6.55% of marine area). The 80 km buffer includes substantial land.
+Shallow water area is a geomorphic capacity proxy, not direct spawning habitat.
+
+Population and land use are proxies of anthropogenic pressure, not fishing effort.
+No 1900s local coral or benthic-habitat time series is available in the earlier
+workflow. Allen Coral Atlas is a modern snapshot; its combined Coral/Algae
+class is not measured live coral cover.
+
+The same source data and methods were checked against the previously successful
+historical results before generating Verde Island's series; historic baseline
+contrasts match the archived original analysis to displayed precision.
+
+ALL STAGES PASSED.
+Historical master: 119 annual Verde Island rows, 1900–2018, no missing values.
+Modern Atlas: 193.205 km² mapped habitat; Coral/Algae 100.159 km². Sand + Rubble 35.536 km².
+QC: removed 358 duplicates among 39588 clipped polygons. Corrected raw area 214.933 km² to 193.205 km²; cross-class residual 0.537 m².
+67 complete WFS leaf tiles (coverage CSV); no server-capped leaf accepted. PNGs and PDF file boundaries verified.
+Original historical contrast replicated to displayed precision. No other site included in the production master.

@@ -1,0 +1,2 @@
+site,clipped_feature_count,exact_duplicate_features,raw_polygon_sum_km2,exact_dedup_polygon_sum_km2,within_class_union_sum_km2,all_class_union_km2,residual_cross_class_overlap_km2,mapped_class_union_sum_km2
+Verde Island,39588,358,214.93280477114868,193.20461030391286,193.20460329520773,193.20460275776514,5.37442588210979e-07,193.20460329520773
